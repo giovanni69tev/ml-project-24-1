@@ -14,7 +14,7 @@
 
 | Участник | Роль | GitHub |
 |---|---|---|
-| _ФИО_ | Лидер, аналитик данных, инженер по подготовке данных, ML-инженер, аналитик результатов | [@giovanni69tev](https://github.com/giovanni69tev) |
+| Голядкин Иван Андреевич | Лидер, аналитик данных, инженер по подготовке данных, ML-инженер, аналитик результатов | [@giovanni69tev](https://github.com/giovanni69tev) |
 
 ## Данные
 
@@ -64,7 +64,7 @@ ml-project-24-1/
 ## Ссылки
 
 - Ноутбук в Google Colab: [final_project.ipynb](https://colab.research.google.com/github/giovanni69tev/ml-project-24-1/blob/main/notebooks/final_project.ipynb)
-- Отчёт: [report/](report/)
+- Отчёт: [report/Отчёт_ML_ПО24-1.pdf](report/Отчёт_ML_ПО24-1.pdf) (и .docx)
 - Презентация: [presentation/](presentation/)
 
 ## Как запустить

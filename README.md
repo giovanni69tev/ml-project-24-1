@@ -15,9 +15,9 @@
 | Участник | Роль | Зона ответственности | GitHub |
 |---|---|---|---|
 | Голядкин Иван Андреевич | Лидер | репозиторий, README, итоговый ноутбук, отчёт | [@giovanni69tev](https://github.com/giovanni69tev) |
-| _ФИО_ | Аналитик данных | EDA — `notebooks/01_eda.ipynb` | [@dhl71l](https://github.com/dhl71l) |
+| Ракым Бексултан | Аналитик данных | EDA — `notebooks/01_eda.ipynb` | [@dhl71l](https://github.com/dhl71l) |
 | _ФИО_ | Инженер по подготовке данных | предобработка — `notebooks/02_preprocessing.ipynb` | [@emil58368-cpu](https://github.com/emil58368-cpu) |
-| _ФИО_ | ML-инженер | модели и GridSearchCV — `notebooks/03_models.ipynb` | [@59ToXI1C](https://github.com/59ToXI1C) |
+| Хандани Эмиль | ML-инженер | модели и GridSearchCV — `notebooks/03_models.ipynb` | [@59ToXI1C](https://github.com/59ToXI1C) |
 | _ФИО_ | Аналитик результатов | метрики, интерпретация, презентация | [@artifaxus](https://github.com/artifaxus) |
 
 ## Данные

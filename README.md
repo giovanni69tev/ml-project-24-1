@@ -68,7 +68,7 @@ ml-project-24-1/
 ## Ссылки
 
 - Ноутбук в Google Colab: [final_project.ipynb](https://colab.research.google.com/github/giovanni69tev/ml-project-24-1/blob/main/notebooks/final_project.ipynb)
-- Отчёт: [report/Отчёт_ML_ПО24-1.pdf](report/Отчёт_ML_ПО24-1.pdf) (и .docx)
+- Отчёт: [report/Отчёт_ML_ПО24-1.docx](report/Отчёт_ML_ПО24-1.docx)
 - Презентация: [presentation/Презентация_ML_ПО24-1.pdf](presentation/Презентация_ML_ПО24-1.pdf)
 
 ## Как запустить

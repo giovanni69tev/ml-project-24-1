@@ -70,7 +70,3 @@ ml-project-24-1/
 - Ноутбук в Google Colab: [final_project.ipynb](https://colab.research.google.com/github/giovanni69tev/ml-project-24-1/blob/main/notebooks/final_project.ipynb)
 - Отчёт: [report/Отчёт_ML_ПО24-1.docx](report/Отчёт_ML_ПО24-1.docx)
 - Презентация: [presentation/Презентация_ML_ПО24-1.pdf](presentation/Презентация_ML_ПО24-1.pdf)
-
-## Как запустить
-
-Откройте ссылку на Colab выше и выберите «Среда выполнения → Выполнить все». Данные загружаются из этого репозитория автоматически. Используются библиотеки pandas, matplotlib, seaborn, scikit-learn и shap (в Colab установлены по умолчанию).
